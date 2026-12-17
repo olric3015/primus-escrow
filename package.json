@@ -1,0 +1,22 @@
+{
+  "name": "primus-escrow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PostProof: zkTLS escrow for paid X promos, settled with Primus attestations",
+  "license": "MIT",
+  "scripts": {
+    "test": "hardhat test",
+    "deploy": "node deploy.js",
+    "demo:deal": "node 1-anlasma-olustur.js",
+    "demo:proof": "node 2-kanit-uret.js",
+    "demo:claim": "node 3-odeme-al.js"
+  },
+  "dependencies": {
+    "@primuslabs/zktls-core-sdk": "0.3.9",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  }
+}

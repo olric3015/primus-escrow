@@ -1,0 +1,44 @@
+{
+  "recipient": "0x82021659B71A6Ab7f1fF1e8ed9D2F831c63552ea",
+  "request": {
+    "url": "https://cdn.syndication.twimg.com/tweet-result?id=2125942324018520183&token=a",
+    "header": "",
+    "method": "GET",
+    "body": ""
+  },
+  "reponseResolve": [
+    {
+      "keyName": "id",
+      "parseType": "",
+      "parsePath": "$.id_str"
+    },
+    {
+      "keyName": "author",
+      "parseType": "",
+      "parsePath": "$.user.screen_name"
+    },
+    {
+      "keyName": "text",
+      "parseType": "",
+      "parsePath": "$.text"
+    },
+    {
+      "keyName": "created_at",
+      "parseType": "",
+      "parsePath": "$.created_at"
+    }
+  ],
+  "data": "{\"author\":\"OlricOnlyfornft\",\"created_at\":\"2026-11-26T13:18:42.000Z\",\"id\":\"2125942324018520183\",\"text\":\"been spending more time on the dev side lately.\\\\ntoday i proved i own my X account without giving anyone my password\\\\n\\\\n@primus_labs has a skills repo now, basically setup guides that AI coding assistants can follow.\\\\n i picked the zkTLS one and let my AI assistant do the heavy https://t.co/q1SD1FRB93\"}",
+  "attConditions": "[{\"op\":\"REVEAL_STRING\",\"field\":\"$.id_str\",\"reveal_id\":\"id\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.user.screen_name\",\"reveal_id\":\"author\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.text\",\"reveal_id\":\"text\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.created_at\",\"reveal_id\":\"created_at\"}]",
+  "timestamp": 1797523047095,
+  "additionParams": "{\"algorithmType\":\"proxytls\"}",
+  "attestors": [
+    {
+      "attestorAddr": "0x5ed3176045f68617b0958a61ac1868875c98c14d",
+      "url": "https://primuslabs.xyz"
+    }
+  ],
+  "signatures": [
+    "0x96bd1af397db74a80fbe740af636aef3ad4fc1c350588e8534a74eab9bdbd37043534e5f7403b2d6e41b5c8858436be6de99a9aa384ea9131b9c210d3f56505a1b"
+  ]
+}

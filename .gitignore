@@ -1,0 +1,15 @@
+# secrets - never commit
+anahtarlar.txt
+test-cuzdan.txt
+creator-cuzdan.txt
+.env
+
+# build / deps
+node_modules/
+artifacts/
+cache/
+
+# old demo run (replaced by deployed-sepolia.json / demo-deal.json / proof-deal-*.json)
+deployed.json
+demo-anlasma.json
+kanit-anlasma-*.json
